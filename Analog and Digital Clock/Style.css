@@ -1,0 +1,56 @@
+body{
+  background-color: black;
+  overflow: hidden;
+}
+#clockContainer {
+  position: relative;
+  background: url(clock.png) no-repeat;
+  background-size: 100%;
+  border-radius: 50%;
+  box-shadow: 0px 0px 100px 1px gray;
+  height: 40vw;
+  width: 40vw;
+  margin: 100px auto;
+  border: 1px solid black;
+}
+#hour,
+#minute,
+#second {
+  position: absolute;
+  background: black;
+  border-radius: 10px;
+  transform-origin: bottom;
+}
+#hour {
+  width: 1.5%;
+  height: 25%;
+  top: 25.5%;
+  left: 49%;
+}
+#minute {
+  width: 1%;
+  height: 35%;
+  top: 15.3%;
+  left: 49.3%;
+  opacity: 0.8;
+}
+#second {
+  background-color: red;
+  width: 0.5%;
+  height: 40%;
+  top: 10%;
+  opacity: 0.8;
+  left: 49.5%;
+}
+#digitalClock{
+  text-align: center;
+  margin-top: -5vw;
+  font-family: 'Courier New', monospace;
+  font-size: clamp(24px, 5vw, 64px);
+  font-weight: bold;
+  color: #00ffff;
+  text-shadow:
+    0 0 8px #00ffff,
+    0 0 20px #00ffff,
+    0 0 40px #00ffff;
+}
